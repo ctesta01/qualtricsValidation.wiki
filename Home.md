@@ -38,3 +38,5 @@ qualtricsMath takes an arithmetic expression (using Javascript's operators), com
 
 ### hideBox()
 
+### qualtricsSet()
+`qualtricsSet(cell, value, qid)`
